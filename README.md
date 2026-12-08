@@ -72,7 +72,7 @@ DataCrunch is a European (Finland-based) GPU cloud offering on-demand and reserv
 
 Everything profiled for DataCrunch is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/datacrunch/](https://apis.io/providers/datacrunch/)** — or go straight to one of the APIs or properties below.
 
-### APIs (11)
+### APIs (22)
 
 - [DataCrunch Balance API](https://apis.io/apis/datacrunch/datacrunch-balance-api/) — The Balance API from DataCrunch — 1 operation(s) for balance.
 - [DataCrunch Images API](https://apis.io/apis/datacrunch/datacrunch-images-api/) — The Images API from DataCrunch — 2 operation(s) for images.
@@ -84,7 +84,18 @@ Everything profiled for DataCrunch is published on APIs.io rather than in this r
 - [DataCrunch SSH Keys API](https://apis.io/apis/datacrunch/datacrunch-ssh-keys-api/) — The SSH Keys API from DataCrunch — 2 operation(s) for ssh keys.
 - [DataCrunch Startup Scripts API](https://apis.io/apis/datacrunch/datacrunch-startup-scripts-api/) — The Startup Scripts API from DataCrunch — 2 operation(s) for startup scripts.
 - [DataCrunch Volumes API](https://apis.io/apis/datacrunch/datacrunch-volumes-api/) — The Volumes API from DataCrunch — 4 operation(s) for volumes.
-- [DataCrunch O Auth API](https://apis.io/apis/datacrunch/datacrunch-oauth-api/) — The OAuth API from DataCrunch — 1 operation(s) for oauth.
+- [DataCrunch Authentication API](https://apis.io/apis/datacrunch/datacrunch-authentication-api/) — The Authentication API from DataCrunch — 1 operation(s) for authentication.
+- [DataCrunch Clusters API](https://apis.io/apis/datacrunch/datacrunch-clusters-api/) — Deploy and manage clusters. **Beta:** Clusters API is under active development and may change without notice.
+- [DataCrunch Container Registry API](https://apis.io/apis/datacrunch/datacrunch-container-registry-api/) — The Container Registry API from DataCrunch — 1 operation(s) for container registry.
+- [DataCrunch Container Types API](https://apis.io/apis/datacrunch/datacrunch-container-types-api/) — The Container Types API from DataCrunch — 1 operation(s) for container types.
+- [DataCrunch Instance groups API](https://apis.io/apis/datacrunch/datacrunch-instance-groups-api/) — The Instance groups API from DataCrunch — 2 operation(s) for instance groups.
+- [DataCrunch Journal API](https://apis.io/apis/datacrunch/datacrunch-journal-api/) — Operations related to activity journal and audit log for cloud resources. **Beta:** Journal and audit log API is under active development and may change…
+- [DataCrunch Long Term API](https://apis.io/apis/datacrunch/datacrunch-long-term-api/) — The Long Term API from DataCrunch — 3 operation(s) for long term.
+- [DataCrunch Managed Endpoints API](https://apis.io/apis/datacrunch/datacrunch-managed-endpoints-api/) — The Managed Endpoints API from DataCrunch — 1 operation(s) for managed endpoints.
+- [DataCrunch Object Storage API](https://apis.io/apis/datacrunch/datacrunch-object-storage-api/) — S3-compatible object storage. Manage access keys, and buckets. Read more about our object storage support…
+- [DataCrunch Private Networks (internal) API](https://apis.io/apis/datacrunch/datacrunch-private-networks-internal-api/) — The Private Networks (internal) API from DataCrunch — 4 operation(s) for private networks (internal).
+- [DataCrunch Serverless Jobs API](https://apis.io/apis/datacrunch/datacrunch-serverless-jobs-api/) — The Serverless Jobs API from DataCrunch — 9 operation(s) for serverless jobs.
+- [DataCrunch Volume Types API](https://apis.io/apis/datacrunch/datacrunch-volume-types-api/) — The Volume Types API from DataCrunch — 1 operation(s) for volume types.
 
 ### Published properties
 
@@ -94,7 +105,44 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Datacrunch Agentic Access](https://apis.io/agentic-access/datacrunch/datacrunch-agentic-access/)
+- [DataCrunch Agentic Access](https://apis.io/agentic-access/datacrunch/datacrunch-agentic-access/)
+
+#### JSON Schema (61)
+
+The data models the API reads and writes.
+
+- [AccessKeyPublicResponseDto](https://apis.io/schemas/datacrunch/datacrunch-access-key-public-response-dto/)
+- [AddKeyDto](https://apis.io/schemas/datacrunch/datacrunch-add-key-dto/)
+- [AddScriptDto](https://apis.io/schemas/datacrunch/datacrunch-add-script-dto/)
+- [BalanceResponseDto](https://apis.io/schemas/datacrunch/datacrunch-balance-response-dto/)
+- [BucketNameAvailabilityResponseDto](https://apis.io/schemas/datacrunch/datacrunch-bucket-name-availability-response-dto/)
+- [BucketNameRequestDto](https://apis.io/schemas/datacrunch/datacrunch-bucket-name-request-dto/)
+- [ClusterAvailabilityResponseDto](https://apis.io/schemas/datacrunch/datacrunch-cluster-availability-response-dto/)
+- [ClusterType](https://apis.io/schemas/datacrunch/datacrunch-cluster-type/)
+- [ContainerDeploymentTemplateDetailPublicApiDto](https://apis.io/schemas/datacrunch/datacrunch-container-deployment-template-detail-public-api-dto/)
+- [ContainerDeploymentTemplatePublicApiDto](https://apis.io/schemas/datacrunch/datacrunch-container-deployment-template-public-api-dto/)
+- [ContainerRegistryPricingResponseDto](https://apis.io/schemas/datacrunch/datacrunch-container-registry-pricing-response-dto/)
+- [ContainerType](https://apis.io/schemas/datacrunch/datacrunch-container-type/)
+- [CreateAccessKeyPublicDto](https://apis.io/schemas/datacrunch/datacrunch-create-access-key-public-dto/)
+- [CreateAccessKeyPublicResponseDto](https://apis.io/schemas/datacrunch/datacrunch-create-access-key-public-response-dto/)
+- [CreateDeploymentPublicApiDto](https://apis.io/schemas/datacrunch/datacrunch-create-deployment-public-api-dto/)
+- [CreateInstanceGroupDto](https://apis.io/schemas/datacrunch/datacrunch-create-instance-group-dto/)
+- [CreateRegistryCredentialsPublicApiDto](https://apis.io/schemas/datacrunch/datacrunch-create-registry-credentials-public-api-dto/)
+- [CreateScaledJobDto](https://apis.io/schemas/datacrunch/datacrunch-create-scaled-job-dto/)
+- [CreateVolumePublicDto](https://apis.io/schemas/datacrunch/datacrunch-create-volume-public-dto/)
+- [DeleteKeysPublicDto](https://apis.io/schemas/datacrunch/datacrunch-delete-keys-public-dto/)
+- [DeleteScriptsDto](https://apis.io/schemas/datacrunch/datacrunch-delete-scripts-dto/)
+- [DeployClusterPublicDto](https://apis.io/schemas/datacrunch/datacrunch-deploy-cluster-public-dto/)
+- [DeployContainerDeploymentTemplatePublicApiDto](https://apis.io/schemas/datacrunch/datacrunch-deploy-container-deployment-template-public-api-dto/)
+- [DeployInstancePublicDto](https://apis.io/schemas/datacrunch/datacrunch-deploy-instance-public-dto/)
+- [DeploymentLogEntryPublicApiResponseDto](https://apis.io/schemas/datacrunch/datacrunch-deployment-log-entry-public-api-response-dto/)
+- …and 36 more published on APIs.io
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Datacrunch Context](https://apis.io/jsonld/datacrunch/datacrunch-context/)
 
 #### Collections (12)
 
@@ -113,31 +161,37 @@ Postman and Open Collection request collections.
 - [DataCrunch Public Balance Startup Scripts API](https://apis.io/collections/datacrunch/open-datacrunch-startup-scripts-api/)
 - [DataCrunch Public Balance Volumes API](https://apis.io/collections/datacrunch/open-datacrunch-volumes-api/)
 
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [DataCrunch API Rules](https://apis.io/rules/datacrunch/datacrunch-rules/)
+
 #### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Datacrunch Authentication](https://apis.io/security/datacrunch/datacrunch-authentication/)
-- [Datacrunch Domain Security](https://apis.io/security/datacrunch/datacrunch-domain-security/)
-- [Datacrunch Vulnerability Disclosure](https://apis.io/security/datacrunch/datacrunch-vulnerability-disclosure/)
+- [DataCrunch Authentication](https://apis.io/security/datacrunch/datacrunch-authentication/)
+- [DataCrunch Domain Security](https://apis.io/security/datacrunch/datacrunch-domain-security/)
+- [DataCrunch Vulnerability Disclosure](https://apis.io/security/datacrunch/datacrunch-vulnerability-disclosure/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Datacrunch Plans Pricing](https://apis.io/plans/datacrunch/datacrunch-plans-pricing/)
+- [DataCrunch Plans Pricing](https://apis.io/plans/datacrunch/datacrunch-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Datacrunch Rate Limits](https://apis.io/rate-limits/datacrunch/datacrunch-rate-limits/)
+- [DataCrunch Rate Limits](https://apis.io/rate-limits/datacrunch/datacrunch-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Datacrunch Finops](https://apis.io/finops/datacrunch/datacrunch-finops/)
+- [DataCrunch Finops](https://apis.io/finops/datacrunch/datacrunch-finops/)
 
 ## Where to find this API
 
@@ -145,23 +199,31 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://datacrunch.io)
 - [Documentation](https://docs.datacrunch.io/)
+- [Getting started](https://docs.verda.com/start-here/user-guides/quickstart/index)
+- [API reference](https://api.verda.com/v1/docs)
+- [Pricing](https://verda.com/pricing)
+- [Changelog](https://docs.verda.com/welcome-to-verda/release-notes/)
 - [Blog](https://verda.com/blog)
+- [Security](https://vdp.datacrunch.io)
+- [Trust centre](https://trust.verda.com)
+- [Terms of service](https://verda.com/terms-and-conditions)
+- [Privacy policy](https://verda.com/privacy-policy)
 - [GitHub](https://github.com/DataCrunch-io)
 
 ## API Evangelist rating
 
-**Kin Score 27.6** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 34.4** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 66.1 |
-| Contract quality | 48.7 |
-| Contract governance | 0.0 |
-| Operational transparency | 10.5 |
+| Discoverability | 73.2 |
+| Contract quality | 61.9 |
+| Contract governance | 13.6 |
+| Operational transparency | 21.4 |
 | Developer ergonomics | 32.1 |
-| Access clarity | 7.9 |
+| Access clarity | 6.4 |
 
-**Agent readiness 17.9** — agent-aware
+**Agent readiness 27.6** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -171,8 +233,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
-| Error Semantics | — |
-| OpenAPI Examples | — |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
@@ -184,6 +246,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | mostly (partial credit) |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 16.4** — Horizontal (data, software, accessibility, platform)
 
