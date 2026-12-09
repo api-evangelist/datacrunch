@@ -197,7 +197,7 @@ What the API costs to run, by operation.
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://datacrunch.io)
+- [Website](https://verda.com)
 - [Documentation](https://docs.datacrunch.io/)
 - [Getting started](https://docs.verda.com/start-here/user-guides/quickstart/index)
 - [API reference](https://api.verda.com/v1/docs)
